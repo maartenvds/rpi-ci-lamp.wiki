@@ -27,4 +27,9 @@ Restart network manager:
 sudo /etc/init.d/networking restart
 ```
 
+If  hostname resolution does not work, you can set static nameserver addresses by appending the following to /etc/dhcpcd.conf
+
+```
+interface wlan0
+static domain_name_servers=10.151.0.105 10.151.0.106 8.8.8.8
 ```
